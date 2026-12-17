@@ -1,0 +1,17 @@
+
+{
+  "name": "rn_builders_prototype",
+  "version": "1.0.0",
+  "description": "Official website of R.N. Builders Pvt. Ltd.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

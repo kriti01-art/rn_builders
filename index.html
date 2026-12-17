@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R.N. Builders Pvt. Ltd. | Building Trust, Creating Futures</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="bar">
+    <button class="icon" id="menuBtn" aria-label="Menu">☰</button>
+    <a class="brand" href="#home"><img src="assets/rn-builders-logo.jpg" alt=""><b>R.N. Builders</b></a>
+    <div class="tools">
+      <button class="icon" id="themeBtn" aria-label="Switch dark or light mode">◐</button>
+      <button class="icon" id="searchBtn" aria-label="Search">⌕</button>
+    </div>
+  </div>
+  <form id="search" hidden><input type="search" placeholder="Search: services, projects, jobs…" aria-label="Search the site"><button>Go</button><span role="status"></span></form>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#updates">Updates</a><a href="#work">Work With Us</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="slide on" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=80')"><h1><span>Strong foundations.</span><span>Lasting futures.</span></h1></div>
+  <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=80')"><h2><span>Homes planned</span><span>around your life.</span></h2></div>
+  <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=80')"><h2><span>Spaces that help</span><span>business grow.</span></h2></div>
+  <div class="dots"></div>
+</section>
+<section class="welcome">
+  <h2 class="from-left">Welcome to</h2>
+  <img class="from-right" src="assets/rn-builders-logo.jpg" alt="R.N. Builders">
+  <p class="from-left">Building trust, creating futures. We plan carefully, communicate clearly and build to last, from Jadibuti, Kathmandu.</p>
+</section>
+<section class="split" id="about">
+  <div class="from-left"><h2>About us</h2><p>At R.N. Builders Pvt. Ltd., every project is a chance to create something reliable and meaningful. From the first conversation to the finishing details, we focus on quality workmanship and your trust.</p><a class="btn" href="#contact">Talk to our team</a></div>
+  <img class="frame from-right" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80" alt="Interior of a modern house">
+</section>
+<section id="services" class="dark">
+  <h2>Services</h2>
+  <ul class="rows">
+    <li><h3>Building construction</h3><p>Construction shaped around your goals and requirements.</p></li>
+    <li><h3>Residential projects</h3><p>Thoughtfully planned spaces for comfortable living.</p></li>
+    <li><h3>Commercial projects</h3><p>Functional spaces that help businesses work and grow.</p></li>
+    <li><h3>Planning and consultation</h3><p>Practical guidance to take the next step with confidence.</p></li>
+  </ul>
+</section>
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="gallery">
+    <figure class="from-left"><img class="frame" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt=""><figcaption>Residential construction</figcaption></figure>
+    <figure><img class="frame" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt=""><figcaption>Modern architecture</figcaption></figure>
+    <figure class="from-right"><img class="frame" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" alt=""><figcaption>Commercial spaces</figcaption></figure>
+  </div>
+  <p class="note">Sample photos. Replace with real R.N. Builders projects.</p>
+</section>
+<section id="updates">
+  <h2>Updates</h2>
+  <p>Company news and site progress will appear here.</p>
+</section>
+<section id="work" class="dark">
+  <h2>Work with us</h2>
+  <p>Engineers, supervisors and skilled workers: send us your details and experience.</p>
+  <a class="btn" href="mailto:r.n.buildersnpl@gmail.com?subject=Work%20with%20R.N.%20Builders">Email your CV</a>
+</section>
+<section id="contact" class="split">
+  <div><h2>Contact</h2>
+    <p><a href="tel:9851408235">9851408235</a><br><a href="tel:9860179681">9860179681</a><br><a href="mailto:r.n.buildersnpl@gmail.com">r.n.buildersnpl@gmail.com</a><br>Jadibuti, Kathmandu, Nepal</p></div>
+  <form id="contactForm">
+    <input name="name" required placeholder="Your name" aria-label="Your name">
+    <input name="contact" required placeholder="Email or phone" aria-label="Email or phone">
+    <textarea name="message" rows="4" required placeholder="About your project" aria-label="About your project"></textarea>
+    <button class="btn">Send enquiry by email</button>
+  </form>
+</section>
+</main>
+<footer>© <span id="year"></span> R.N. Builders Pvt. Ltd.</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
